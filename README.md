@@ -2,7 +2,9 @@
   <img width="1280" height="389" alt="BINDops" src="https://github.com/user-attachments/assets/25732e73-b058-452f-b25c-5ad5cbb82051" />
 </p>
 <p align="center">
-  The code depends on DiffPepBuilder / DiffPepDock and a `speeddock` package (SpeedDock is not public). Neither is given here. You also need PyTorch, OpenFold, DockQ and ESM.
+  The code depends on DiffPepBuilder / DiffPepDock and a `speeddock` package (SpeedDock is not public). Neither is given here. You also need PyTorch, OpenFold, DockQ and ESM. 
+  TriBeta [poster](url) and [Abstract](url).
+</p>
   
 >**This repo is for documentation and is not runnable as-is.** `run_full.sh` and several modules hardcode my machine paths (`/8TBDrive1/jithesh/docking_model`, `/8TBDrive2/DiffPepBuilder`, `~/bin/capped_run.sh`, `~/bin/gpu_lease.sh`). A runnable public release is   planned once the results justify it.
 
